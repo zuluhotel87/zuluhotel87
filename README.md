@@ -8,7 +8,6 @@ Passionate about software architecture, automation,
 scalable applications and game development.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/francis-lacerte)
-[![Bonzwel](https://img.shields.io/badge/Bonzwel-2563EB?style=for-the-badge&logoColor=white)](https://bonzwel.com)
 
 </div>
 
