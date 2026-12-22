@@ -42,7 +42,7 @@ scalable applications and game development.
 
 - **[Bonzwel](https://bonzwel.com)** — Business management
   and automation platform for service companies.
-- **Tactics Arena** — Multiplayer fantasy turn-based
+- **[Tactics Arena](https://tactics-arena.com)** — Multiplayer fantasy turn-based
   tactical strategy game.
 
 ## Engineering Principles
